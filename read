@@ -1,0 +1,43 @@
+# Python Fundamentals Practice
+
+A collection of beginner-friendly Python scripts covering basic programming concepts, loops, functions, data structures, and comprehensions.
+
+## Project Files
+
+### 1. `list_analysis.py`
+Analyzes a list of numbers using basic `for` loops and `if` conditions without relying on built-in aggregation functions:
+- Separates even and odd numbers.
+- Calculates the total sum.
+- Counts numbers greater than 50.
+- Finds the maximum and minimum values.
+
+### 2. `functions_practice.py`
+Contains reusable Python functions for common operations:
+- `avg(nums)`: Calculates the average of a list of numbers.
+- `big_small(nums)`: Returns the largest and smallest values in a list.
+- `prime(n)`: Checks whether a number is prime.
+- `evens(nums)`: Filters and returns even numbers from a list.
+- `top(d)`: Finds the student with the highest grade in a dictionary.
+
+### 3. `students_tasks.py`
+Works with a list of student dictionaries to perform basic data operations:
+- Prints all student names.
+- Computes the average grade.
+- Identifies the top-scoring student.
+- Filters students scoring above 80.
+- Sorts students from highest to lowest grade.
+- Adds a new student record to the list.
+
+### 4. `comprehensions_and_generators.py`
+Demonstrates cleaner Pythonic syntax and iteration tools:
+- List and dictionary comprehensions.
+- Using `enumerate()` for index-value pairs.
+- Combining sequences with `zip()`.
+- Generating even numbers lazily with a Python generator (`yield`).
+
+## How to Run
+
+1. Make sure Python 3 is installed on your machine.
+2. Run any script from the terminal:
+   ```bash
+   python list_analysis.py
